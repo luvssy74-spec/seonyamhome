@@ -20,7 +20,5 @@ window.PAGE = {
 // no: 영상 번호 (릴스에서 "○번 검색" 안내할 번호), name: 상품명,
 // url: 쿠팡파트너스 링크 (link.coupang.com/...), image: 상품 사진 주소(선택)
 window.PRODUCTS = [
-  { no: 3, name: "예시) 노트북 트리플 모니터", url: "#", image: "" },
-  { no: 2, name: "예시) 무선 자동센서 휴지통", url: "#", image: "" },
-  { no: 1, name: "예시) 접이식 빨래 건조대", url: "#", image: "" }
+  { no: 1, name: "에스위두 핸즈프리 드라이기 거치대 스탠드 (화이트)", url: "https://link.coupang.com/a/jtt7CqbBp6", image: "" }
 ];
