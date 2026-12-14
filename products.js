@@ -3,7 +3,7 @@
 window.PAGE = {
   name: "서냠홈",                                   // 페이지 이름
   intro: "예비신부의 신혼집·혼수 꿀템",             // 소개 첫 줄
-  intro2: "좁은 집도 넓게, 살림은 편하게",          // 소개 둘째 줄
+  intro2: "✧ 좁은 집도 넓게, 살림은 편하게 ✧",      // 소개 둘째 줄
   avatar: "avatar.jpg",                             // 프로필 사진 파일 (없으면 이름 첫 글자 표시)
   instagram: "https://www.instagram.com/seonyamhome/",
   disclosure: "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
